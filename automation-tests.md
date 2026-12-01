@@ -86,6 +86,7 @@ A high-performance, responsive single-page portfolio application that showcases 
      - `Developer Productivity IDE Extensions` (EY GDS Strategic Initiative)
      - `Martial Arts Event Manager Platform` (Personal Project)
      - `AI Resume Tailor — Chrome Extension` (Personal Project with Chrome Web Store link: `https://chromewebstore.google.com/detail/ai-resume-tailor-ats-opti/ahmhgkebahknghpppgicnhcfbhlnjncj`)
+     - `Interview Prep Hub` (Personal Project with live portal link: `https://vishnu1562.github.io/Interview-Prep-Hub/`)
      - `Multi-Profile Job Radar Bot` (Personal Project with live portal link: `https://vishnu1562.github.io/Job_Bot/`)
   3. Click project link on a project card.
 * **Expected Results**:
@@ -206,6 +207,16 @@ A high-performance, responsive single-page portfolio application that showcases 
   1. Personal mobile phone number (`+91 8078854995`) is NOT displayed anywhere in the visible website UI to prevent spam and protect privacy.
   2. Mobile number remains strictly inside the downloadable PDF resume (`Vishnu_V_Resume.pdf`) for verified recruiters.
 * **Final State**: Mobile privacy enforced across website UI.
+
+### HF-017: Interview Prep Hub Project Showcase
+* **Preconditions**: User navigates to `#projects` section on the portfolio website.
+* **Actions**: Inspect `Interview Prep Hub` project card.
+* **Expected Results**:
+  1. Displays title: `Interview Prep Hub` placed right after `AI Resume Tailor — Chrome Extension`.
+  2. Highlights zero-backend static PWA synced with Multi-Profile Job Radar, topic drill arena (Junior Trap vs. Senior Depth), live JD matcher, GitHub Gist sync, and BYO-key multi-provider AI mock coach (Gemini, Groq, OpenAI).
+  3. Lists technologies: `TypeScript`, `Node.js`, `PWA / Service Worker`, `Gemini / Groq / OpenAI`, `GitHub Gist Sync`, `Node Test Runner`.
+  4. Links directly to `https://github.com/Vishnu1562/Interview-Prep-Hub` and live portal `https://vishnu1562.github.io/Interview-Prep-Hub/` labeled `"Live Portal"` with `target="_blank"` and `rel="noopener noreferrer"`.
+* **Final State**: Interview Prep Hub verified in the Featured Projects showcase on the portfolio website.
 
 ---
 

@@ -112,6 +112,16 @@ const initialState: PortfolioState = {
       architecture: 'Manifest V3 side panel and service worker with local Chrome storage and client-side ATS PDF generation.',
     },
     {
+      title: 'Interview Prep Hub',
+      subtitle: 'Personal Project • Job-Synced Interview Prep PWA',
+      description:
+        'Zero-backend static web application and installable PWA synced dynamically with Multi-Profile Job Radar across Power Platform and Full Stack tracks, featuring Junior Trap vs. Senior Depth drills, 3-level follow-up chains, a live JD skill-gap matcher, GitHub Gist sync, and an optional BYO-key AI mock coach.',
+      techStack: ['TypeScript', 'Node.js', 'PWA / Service Worker', 'Gemini / Groq / OpenAI', 'GitHub Gist Sync', 'Node Test Runner'],
+      githubUrl: 'https://github.com/Vishnu1562/Interview-Prep-Hub',
+      liveUrl: 'https://vishnu1562.github.io/Interview-Prep-Hub/',
+      architecture: 'Zero-dependency custom TypeScript static bundler outputting to GitHub Pages with offline Service Worker caching, LocalStorage persistence, and optional GitHub Gist backup.',
+    },
+    {
       title: 'Multi-Profile Job Radar Bot',
       subtitle: 'Personal Project • Automated Daily Job Scanner',
       description:

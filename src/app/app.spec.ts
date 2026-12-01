@@ -152,6 +152,28 @@ describe('Vishnu V - Portfolio Application (Behavioral Contract Tests)', () => {
       expect(cwsLink?.getAttribute('rel')).toContain('noreferrer');
     });
 
+    it('HF-017: should display Interview Prep Hub after AI Resume Tailor with GitHub and Live Portal links', () => {
+      const projects = component.projects();
+      const aiIndex = projects.findIndex((p) => p.title.includes('AI Resume Tailor'));
+      const prepIndex = projects.findIndex((p) => p.title === 'Interview Prep Hub');
+      expect(prepIndex).toBe(aiIndex + 1);
+
+      const prepHub = projects[prepIndex];
+      expect(prepHub.githubUrl).toBe('https://github.com/Vishnu1562/Interview-Prep-Hub');
+      expect(prepHub.liveUrl).toBe('https://vishnu1562.github.io/Interview-Prep-Hub/');
+      expect(prepHub.techStack).toContain('TypeScript');
+      expect(prepHub.techStack).toContain('PWA / Service Worker');
+
+      const liveLink = compiled.querySelector(
+        '#projects a[href="https://vishnu1562.github.io/Interview-Prep-Hub/"]'
+      );
+      expect(liveLink).toBeTruthy();
+      expect(liveLink?.textContent).toContain('Live Portal');
+      expect(liveLink?.getAttribute('target')).toBe('_blank');
+      expect(liveLink?.getAttribute('rel')).toContain('noopener');
+      expect(liveLink?.getAttribute('rel')).toContain('noreferrer');
+    });
+
     it('should ensure all project GitHub links have rel="noopener noreferrer" and target="_blank"', () => {
       const projectLinks = compiled.querySelectorAll('#projects a[target="_blank"]');
       expect(projectLinks.length).toBeGreaterThanOrEqual(4);
