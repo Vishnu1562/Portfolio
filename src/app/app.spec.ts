@@ -130,13 +130,26 @@ describe('Vishnu V - Portfolio Application (Behavioral Contract Tests)', () => {
       expect(ideTooling).toBeDefined();
     });
 
-    it('HF-013: should display AI Resume Tailor Chrome Extension in featured projects', () => {
+    it('HF-013: should display AI Resume Tailor Chrome Extension in featured projects with Chrome Web Store link', () => {
       const projects = component.projects();
       const aiTailor = projects.find((p) => p.title.includes('AI Resume Tailor'));
       expect(aiTailor).toBeDefined();
       expect(aiTailor?.techStack).toContain('TypeScript');
       expect(aiTailor?.techStack).toContain('Manifest V3');
       expect(aiTailor?.githubUrl).toContain('Vishnu1562/AI_Resume_Tailor');
+      expect(aiTailor?.liveUrl).toBe(
+        'https://chromewebstore.google.com/detail/ai-resume-tailor-ats-opti/ahmhgkebahknghpppgicnhcfbhlnjncj'
+      );
+      expect(aiTailor?.liveLabel).toBe('Chrome Web Store');
+
+      const cwsLink = compiled.querySelector(
+        '#projects a[href="https://chromewebstore.google.com/detail/ai-resume-tailor-ats-opti/ahmhgkebahknghpppgicnhcfbhlnjncj"]'
+      );
+      expect(cwsLink).toBeTruthy();
+      expect(cwsLink?.textContent).toContain('Chrome Web Store');
+      expect(cwsLink?.getAttribute('target')).toBe('_blank');
+      expect(cwsLink?.getAttribute('rel')).toContain('noopener');
+      expect(cwsLink?.getAttribute('rel')).toContain('noreferrer');
     });
 
     it('should ensure all project GitHub links have rel="noopener noreferrer" and target="_blank"', () => {

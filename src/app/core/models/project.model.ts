@@ -5,5 +5,6 @@ export interface ProjectItem {
   techStack: string[];
   githubUrl: string;
   liveUrl?: string;
+  liveLabel?: string;
   architecture: string;
 }

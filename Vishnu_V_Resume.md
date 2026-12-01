@@ -36,9 +36,9 @@ Software Developer with **3+ years** of enterprise engineering experience at **E
 ## PERSONAL PROJECTS
 
 ### **AI Resume Tailor (Chrome Extension)**  
-[github.com/Vishnu1562/AI_Resume_Tailor](https://github.com/Vishnu1562/AI_Resume_Tailor)  
+[Chrome Web Store](https://chromewebstore.google.com/detail/ai-resume-tailor-ats-opti/ahmhgkebahknghpppgicnhcfbhlnjncj) &bull; [github.com/Vishnu1562/AI_Resume_Tailor](https://github.com/Vishnu1562/AI_Resume_Tailor)  
 *Tech Stack: TypeScript, Chrome Extension (Manifest V3), Google Gemini Flash API, Groq (Llama 3.3 70B), PDF.js, Vitest*
-* Built a Chrome Side Panel extension (Manifest V3) that extracts job descriptions from job boards like LinkedIn and Greenhouse to compare with an uploaded resume.
+* Built and published a Chrome Side Panel extension (Manifest V3) on the Chrome Web Store that extracts job descriptions from job boards like LinkedIn and Greenhouse to compare with an uploaded resume.
 * Integrated Gemini Flash and Groq (Llama 3.3) APIs to tailor resume bullet points and summaries to target roles while keeping original experience authentic, with client-side ATS PDF export.
 
 ### **Martial Arts Event Manager Platform**  

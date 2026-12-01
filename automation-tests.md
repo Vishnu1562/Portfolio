@@ -85,8 +85,8 @@ A high-performance, responsive single-page portfolio application that showcases 
      - `Saudi Ministry & Government Web Applications` (EY GDS Client Initiative)
      - `Developer Productivity IDE Extensions` (EY GDS Strategic Initiative)
      - `Martial Arts Event Manager Platform` (Personal Project)
+     - `AI Resume Tailor — Chrome Extension` (Personal Project with Chrome Web Store link: `https://chromewebstore.google.com/detail/ai-resume-tailor-ats-opti/ahmhgkebahknghpppgicnhcfbhlnjncj`)
      - `Multi-Profile Job Radar Bot` (Personal Project with live portal link: `https://vishnu1562.github.io/Job_Bot/`)
-     - `AI Resume Tailor — Chrome Extension` (Personal Project)
   3. Click project link on a project card.
 * **Expected Results**:
   1. Cards accurately describe real implementations without buzzwords (no microservices, no AST, no test suites claim).
@@ -175,9 +175,10 @@ A high-performance, responsive single-page portfolio application that showcases 
 * **Actions**: Inspect `AI Resume Tailor — Chrome Extension` project card.
 * **Expected Results**:
   1. Displays title: `AI Resume Tailor — Chrome Extension`.
-  2. Highlights Manifest V3 side panel architecture, multi-LLM cascading (Google Gemini Flash & Groq Llama 3.3 70B), and anti-hallucination grounding.
-  3. Lists technologies: TypeScript, Manifest V3, Gemini API, Groq, PDF.js, Vitest.
-  4. Links directly to `https://github.com/Vishnu1562/AI_Resume_Tailor`.
+  2. Indicates published status on the Chrome Web Store.
+  3. Highlights Manifest V3 side panel architecture, multi-LLM cascading (Google Gemini Flash & Groq Llama 3.3 70B), and authentic resume tailoring.
+  4. Lists technologies: TypeScript, Manifest V3, Gemini API, Groq, PDF.js, Vitest.
+  5. Links directly to `https://github.com/Vishnu1562/AI_Resume_Tailor` and the published listing `https://chromewebstore.google.com/detail/ai-resume-tailor-ats-opti/ahmhgkebahknghpppgicnhcfbhlnjncj` labeled `"Chrome Web Store"`.
 * **Final State**: AI Resume Tailor project verified on website and resumes.
 
 ### HF-014: Custom Brand Monogram Icon & Favicon

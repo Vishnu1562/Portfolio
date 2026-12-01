@@ -102,11 +102,13 @@ const initialState: PortfolioState = {
     },
     {
       title: 'AI Resume Tailor — Chrome Extension',
-      subtitle: 'Personal Project • Chrome Side Panel & LLM Tailoring',
+      subtitle: 'Personal Project • Published on Chrome Web Store',
       description:
-        'Chrome Side Panel extension that reads job postings on sites like LinkedIn and Greenhouse, highlights keyword gaps, and adapts resume bullet points using Gemini Flash and Groq APIs with client-side PDF export.',
+        'Published Chrome Side Panel extension on the Chrome Web Store that reads job postings on sites like LinkedIn and Greenhouse, highlights keyword gaps, and adapts resume bullet points using Gemini Flash and Groq APIs with client-side PDF export.',
       techStack: ['TypeScript', 'Manifest V3', 'Gemini API', 'Groq (Llama 3.3)', 'PDF.js', 'Vitest'],
       githubUrl: 'https://github.com/Vishnu1562/AI_Resume_Tailor',
+      liveUrl: 'https://chromewebstore.google.com/detail/ai-resume-tailor-ats-opti/ahmhgkebahknghpppgicnhcfbhlnjncj',
+      liveLabel: 'Chrome Web Store',
       architecture: 'Manifest V3 side panel and service worker with local Chrome storage and client-side ATS PDF generation.',
     },
     {
